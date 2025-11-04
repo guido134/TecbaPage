@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigación e Innovación - TECBA | Forjando el Futuro Tecnológico</title>
+    <meta name="description"
+        content="Centro de Investigación e Innovación de TECBA - Proyectos de vanguardia, colaboraciones internacionales y desarrollo tecnológico que transforman el futuro.">
+    <link rel="stylesheet" href="../css/main.css">
+    <script type="module"
+        src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Ftecbadigi8460back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9">
+    </script>
+    <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+</head>
+
+<body class="bg-background font-inter">
+    <!-- Navigation Header -->
+    <nav class="bg-secondary shadow-institutional fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center mb-4">
+                    <img src="/Img/Imagen1.png" alt="TECBA" class="h-10 w-auto mr-3">
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Inicio</a>
+                        <a href="institutional_identity.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Identidad</a>
+                        <a href="faculty_directory.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Docentes</a>
+                        <a href="institutional_statistics.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Estadísticas</a>
+                        <a href="academic_programs.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Programas</a>
+                        <a href="research_and_innovation.html"
+                            class="text-primary font-semibold px-3 py-2 rounded-md text-sm hover:text-accent transition-smooth">Investigación</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-text-secondary hover:text-accent p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-secondary border-t border-surface-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Inicio</a>
+                <a href="institutional_identity.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Identidad</a>
+                <a href="faculty_directory.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Docentes</a>
+                <a href="institutional_statistics.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Estadísticas</a>
+                <a href="academic_programs.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Programas</a>
+                <a href="research_and_innovation.html"
+                    class="text-primary font-semibold block px-3 py-2 rounded-md text-base">Investigación</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden mt-16">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1569852573858-03c9e2877792"
+                alt="Laboratorio de investigación avanzada con equipos tecnológicos de última generación y científicos trabajando"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://images.pexels.com/photos/2280549/pexels-photo-2280549.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+            <div class="absolute inset-0 bg-primary opacity-75"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold text-secondary mb-6 animate-fade-in">
+                Investigación e <span class="text-accent">Innovación</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-secondary-300 mb-8 animate-slide-up">
+                Forjando el futuro tecnológico a través de la investigación de vanguardia
+            </p>
+            <p class="text-lg text-secondary-400 mb-12 max-w-2xl mx-auto animate-slide-up">
+                Proyectos innovadores, colaboraciones internacionales y desarrollo tecnológico que transforman
+                industrias y mejoran la sociedad.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up">
+                <a href="#research-projects" class="btn-primary text-lg px-8 py-4 inline-block">
+                    Explorar Proyectos
+                </a>
+                <a href="#partnerships" class="btn-secondary text-lg px-8 py-4 inline-block">
+                    Ver Colaboraciones
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3">
+                </path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Research Statistics -->
+    <section class="py-16 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Impacto en Números
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Nuestro compromiso con la investigación se refleja en resultados tangibles
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-accent mb-2 counter" data-target="45">0</div>
+                    <p class="text-text-secondary font-medium">Proyectos Activos</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-accent mb-2 counter" data-target="120">0</div>
+                    <p class="text-text-secondary font-medium">Publicaciones</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-accent mb-2 counter" data-target="28">0</div>
+                    <p class="text-text-secondary font-medium">Patentes</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-accent mb-2 counter" data-target="15">0</div>
+                    <p class="text-text-secondary font-medium">Colaboraciones</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Areas Filter -->
+    <section class="py-16 bg-background" id="research-projects">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Áreas de Investigación
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Explora nuestros proyectos de investigación organizados por área de especialización
+                </p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="filter-btn active" data-filter="all">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19 11H5m14-7l-7 7-7-7m14 18l-7-7-7 7"></path>
+                    </svg>
+                    Todas las Áreas
+                </button>
+                <button class="filter-btn" data-filter="ai">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                        </path>
+                    </svg>
+                    Inteligencia Artificial
+                </button>
+                <button class="filter-btn" data-filter="robotics">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z">
+                        </path>
+                    </svg>
+                    Robótica
+                </button>
+                <button class="filter-btn" data-filter="iot">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0">
+                        </path>
+                    </svg>
+                    IoT & Conectividad
+                </button>
+                <button class="filter-btn" data-filter="sustainability">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                        </path>
+                    </svg>
+                    Sostenibilidad
+                </button>
+                <button class="reset-filter-btn" id="reset-filters">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15">
+                        </path>
+                    </svg>
+                    Resetear
+                </button>
+            </div>
+
+            <!-- Research Projects Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+                <!-- AI Project 1 -->
+                <div class="research-project card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2"
+                    data-category="ai" data-status="active">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1645684922842-87793d0b25df"
+                            alt="Sistema de inteligencia artificial procesando datos médicos para diagnóstico asistido"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span
+                            class="px-3 py-1 bg-accent-100 text-accent-700 rounded-full text-sm font-medium">Inteligencia
+                            Artificial</span>
+                        <span
+                            class="px-2 py-1 bg-success-100 text-success-700 rounded-full text-xs font-medium">Activo</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        IA para Diagnóstico Médico Asistido
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Desarrollo de algoritmos de machine learning para asistir en el diagnóstico temprano de
+                        enfermedades cardiovasculares.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-sm text-text-muted">
+                            <span class="font-medium">Dr. Ana Martínez</span> - Líder
+                        </div>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Ver detalles →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Robotics Project 1 -->
+                <div class="research-project card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2"
+                    data-category="robotics" data-status="active">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1700726783633-23c0c6383b00"
+                            alt="Robot industrial autónomo realizando tareas de manufactura de precisión"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span
+                            class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm font-medium">Robótica</span>
+                        <span
+                            class="px-2 py-1 bg-success-100 text-success-700 rounded-full text-xs font-medium">Activo</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Robótica Industrial Autónoma
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Sistemas robóticos inteligentes para automatización de procesos industriales con capacidades de
+                        aprendizaje adaptativo.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-sm text-text-muted">
+                            <span class="font-medium">Dr. Carlos Rodríguez</span> - Líder
+                        </div>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Ver detalles →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- IoT Project 1 -->
+                <div class="research-project card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2"
+                    data-category="iot" data-status="completed">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1572797850236-d4ad5b29b88e"
+                            alt="Red de sensores IoT monitoreando parámetros ambientales en tiempo real"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.pexels.com/photos/159304/network-cable-ethernet-computer-159304.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                    </div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 bg-surface-200 text-surface-700 rounded-full text-sm font-medium">IoT &
+                            Conectividad</span>
+                        <span
+                            class="px-2 py-1 bg-primary-100 text-primary-700 rounded-full text-xs font-medium">Completado</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Smart Cities - Monitoreo Ambiental
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Red de sensores IoT para monitoreo en tiempo real de calidad del aire y condiciones ambientales
+                        urbanas.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-sm text-text-muted">
+                            <span class="font-medium">Dra. Laura Fernández</span> - Líder
+                        </div>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Ver detalles →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sustainability Project 1 -->
+                <div class="research-project card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2"
+                    data-category="sustainability" data-status="active">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1687223160331-9f2bd39151eb"
+                            alt="Paneles solares inteligentes con sistemas de optimización energética automatizada"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span
+                            class="px-3 py-1 bg-success-100 text-success-700 rounded-full text-sm font-medium">Sostenibilidad</span>
+                        <span
+                            class="px-2 py-1 bg-success-100 text-success-700 rounded-full text-xs font-medium">Activo</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Energías Renovables Inteligentes
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Sistemas de optimización automática para maximizar la eficiencia de paneles solares mediante IA
+                        y análisis predictivo.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-sm text-text-muted">
+                            <span class="font-medium">Dr. Miguel Santos</span> - Líder
+                        </div>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Ver detalles →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- AI Project 2 -->
+                <div class="research-project card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2"
+                    data-category="ai" data-status="development">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1624957485490-87d607854977"
+                            alt="Sistema de procesamiento de lenguaje natural analizando documentos académicos"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                    </div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span
+                            class="px-3 py-1 bg-accent-100 text-accent-700 rounded-full text-sm font-medium">Inteligencia
+                            Artificial</span>
+                        <span class="px-2 py-1 bg-warning-100 text-warning-700 rounded-full text-xs font-medium">En
+                            Desarrollo</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Procesamiento de Lenguaje Natural
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Desarrollo de modelos avanzados de NLP para análisis automático de documentos técnicos y
+                        científicos.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-sm text-text-muted">
+                            <span class="font-medium">Dra. Patricia López</span> - Líder
+                        </div>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Ver detalles →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Robotics Project 2 -->
+                <div class="research-project card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2"
+                    data-category="robotics" data-status="development">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1708461859488-2a0c081ff826"
+                            alt="Robot humanoide asistencial interactuando con pacientes en entorno hospitalario"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.pixabay.com/photo/2017/05/10/19/29/robot-2301646_1280.jpg'; this.onerror=null;">
+                    </div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span
+                            class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm font-medium">Robótica</span>
+                        <span class="px-2 py-1 bg-warning-100 text-warning-700 rounded-full text-xs font-medium">En
+                            Desarrollo</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Robótica Asistencial
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Robots humanoides para asistencia en centros de salud y cuidado de personas mayores con
+                        capacidades de interacción social.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-sm text-text-muted">
+                            <span class="font-medium">Dr. Eduardo Morales</span> - Líder
+                        </div>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Ver detalles →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Labs -->
+    <section class="py-16 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Laboratorios de Innovación
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Espacios equipados con tecnología de vanguardia para el desarrollo de proyectos innovadores
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- AI Lab -->
+                <div class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1648502483771-72344a70a468"
+                            alt="Laboratorio de inteligencia artificial con servidores GPU y estaciones de trabajo especializadas"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Laboratorio de IA y Machine Learning
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Equipado con servidores GPU de alta performance, estaciones de trabajo especializadas y software
+                        de última generación para desarrollo de IA.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-accent font-medium">Capacidad: 25 investigadores</span>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Tour virtual →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Robotics Lab -->
+                <div class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1610261625142-102bc21914a0"
+                            alt="Laboratorio de robótica con brazos mecánicos y sistemas de control automatizado"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Laboratorio de Robótica Avanzada
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Espacio dedicado al desarrollo de sistemas robóticos con brazos mecánicos industriales, sensores
+                        avanzados y plataformas de prototipado.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-accent font-medium">Capacidad: 20 investigadores</span>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Tour virtual →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- IoT Lab -->
+                <div class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1605387132052-357a341cc515"
+                            alt="Laboratorio IoT con microcontroladores, sensores y sistemas de comunicación inalámbrica"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Laboratorio IoT y Conectividad
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Desarrollo de soluciones IoT con microcontroladores, sensores especializados y sistemas de
+                        comunicación 5G y LoRaWAN.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-accent font-medium">Capacidad: 30 investigadores</span>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Tour virtual →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnerships Section -->
+    <section class="py-16 bg-background" id="partnerships">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Colaboraciones Estratégicas
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Alianzas nacionales e internacionales que potencian nuestra investigación e innovación
+                </p>
+            </div>
+
+            <!-- International Partnerships -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-semibold text-primary mb-8 text-center">Colaboraciones Internacionales</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- MIT Partnership -->
+                    <div class="card group hover:shadow-elevated transition-all duration-300">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-secondary font-bold text-lg">MIT</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">Massachusetts Institute of Technology</h4>
+                                <p class="text-sm text-text-secondary">Estados Unidos</p>
+                            </div>
+                        </div>
+                        <p class="text-text-secondary mb-4">
+                            Colaboración en investigación de IA aplicada a sistemas autónomos y robótica avanzada.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-accent font-medium">Activa desde 2021</span>
+                            <a href="javascript:void(0)"
+                                class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                                Ver proyectos →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- ETH Zurich Partnership -->
+                    <div class="card group hover:shadow-elevated transition-all duration-300">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-white font-bold text-lg">ETH</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">ETH Zurich</h4>
+                                <p class="text-sm text-text-secondary">Suiza</p>
+                            </div>
+                        </div>
+                        <p class="text-text-secondary mb-4">
+                            Intercambio académico y desarrollo conjunto de tecnologías sostenibles y energías
+                            renovables.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-accent font-medium">Activa desde 2020</span>
+                            <a href="javascript:void(0)"
+                                class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                                Ver proyectos →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- University of Tokyo Partnership -->
+                    <div class="card group hover:shadow-elevated transition-all duration-300">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 bg-success rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-white font-bold text-lg">東大</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">University of Tokyo</h4>
+                                <p class="text-sm text-text-secondary">Japón</p>
+                            </div>
+                        </div>
+                        <p class="text-text-secondary mb-4">
+                            Investigación conjunta en robótica humanoide y sistemas de interacción humano-robot.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-accent font-medium">Activa desde 2022</span>
+                            <a href="javascript:void(0)"
+                                class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                                Ver proyectos →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Industry Partnerships -->
+            <div>
+                <h3 class="text-2xl font-semibold text-primary mb-8 text-center">Alianzas Industriales</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Tech Company 1 -->
+                    <div class="card text-center group hover:shadow-elevated transition-all duration-300">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h4 class="font-semibold text-primary mb-2">TechCorp Argentina</h4>
+                        <p class="text-sm text-text-secondary mb-3">Desarrollo de soluciones IoT industriales</p>
+                        <span class="text-xs text-accent font-medium">5 proyectos activos</span>
+                    </div>
+
+                    <!-- Tech Company 2 -->
+                    <div class="card text-center group hover:shadow-elevated transition-all duration-300">
+                        <div class="w-20 h-20 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h4 class="font-semibold text-primary mb-2">InnovaSoft</h4>
+                        <p class="text-sm text-text-secondary mb-3">Inteligencia artificial para fintech</p>
+                        <span class="text-xs text-accent font-medium">3 proyectos activos</span>
+                    </div>
+
+                    <!-- Tech Company 3 -->
+                    <div class="card text-center group hover:shadow-elevated transition-all duration-300">
+                        <div class="w-20 h-20 bg-success rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h4 class="font-semibold text-primary mb-2">EnergyTech</h4>
+                        <p class="text-sm text-text-secondary mb-3">Sistemas de energía renovable</p>
+                        <span class="text-xs text-accent font-medium">4 proyectos activos</span>
+                    </div>
+
+                    <!-- Tech Company 4 -->
+                    <div class="card text-center group hover:shadow-elevated transition-all duration-300">
+                        <div class="w-20 h-20 bg-warning rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                            </svg>
+                        </div>
+                        <h4 class="font-semibold text-primary mb-2">RoboSolutions</h4>
+                        <p class="text-sm text-text-secondary mb-3">Automatización industrial</p>
+                        <span class="text-xs text-accent font-medium">6 proyectos activos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications and Patents -->
+    <section class="py-16 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Publicaciones y Patentes
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Nuestro compromiso con la difusión del conocimiento y la protección intelectual
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Recent Publications -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-primary mb-6">Publicaciones Recientes</h3>
+                    <div class="space-y-6">
+                        <div class="card">
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-2">
+                                        "Deep Learning Applications in Medical Diagnosis: A Comprehensive Review"
+                                    </h4>
+                                    <p class="text-sm text-text-secondary mb-2">
+                                        Dr. Ana Martínez, Dr. Carlos Rodríguez - IEEE Transactions on Medical Imaging
+                                    </p>
+                                    <span class="text-xs text-accent font-medium">Noviembre 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-2">
+                                        "Autonomous Robotics in Industrial Environments: Safety and Efficiency"
+                                    </h4>
+                                    <p class="text-sm text-text-secondary mb-2">
+                                        Dr. Eduardo Morales, Dra. Laura Fernández - Robotics and Autonomous Systems
+                                    </p>
+                                    <span class="text-xs text-accent font-medium">Octubre 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-2">
+                                        "Smart Grid Optimization Using IoT and Machine Learning"
+                                    </h4>
+                                    <p class="text-sm text-text-secondary mb-2">
+                                        Dr. Miguel Santos, Dra. Patricia López - Energy and AI Journal
+                                    </p>
+                                    <span class="text-xs text-accent font-medium">Septiembre 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Patents -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-primary mb-6">Patentes Registradas</h3>
+                    <div class="space-y-6">
+                        <div class="card">
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-warning-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <svg class="w-6 h-6 text-warning" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-2">
+                                        Sistema de Diagnóstico Médico Asistido por IA
+                                    </h4>
+                                    <p class="text-sm text-text-secondary mb-2">
+                                        Patente AR-2024-001234 - Dr. Ana Martínez, Dr. Carlos Rodríguez
+                                    </p>
+                                    <span class="text-xs text-success font-medium">Aprobada - Agosto 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-error-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <svg class="w-6 h-6 text-error" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-2">
+                                        Algoritmo de Optimización para Paneles Solares
+                                    </h4>
+                                    <p class="text-sm text-text-secondary mb-2">
+                                        Patente AR-2024-001567 - Dr. Miguel Santos, Equipo de Sostenibilidad
+                                    </p>
+                                    <span class="text-xs text-warning font-medium">En Proceso - Julio 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-surface-200 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <svg class="w-6 h-6 text-surface-700" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-2">
+                                        Sistema de Control Robótico Adaptativo
+                                    </h4>
+                                    <p class="text-sm text-text-secondary mb-2">
+                                        Patente AR-2024-001890 - Dr. Eduardo Morales, Dra. Laura Fernández
+                                    </p>
+                                    <span class="text-xs text-success font-medium">Aprobada - Junio 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Research Opportunities -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Oportunidades para Estudiantes
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Participa en proyectos de investigación de vanguardia y desarrolla tu carrera científica
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Research Assistant Program -->
+                <div class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                            Programa de Asistentes de Investigación
+                        </h3>
+                        <p class="text-text-secondary mb-4">
+                            Únete a proyectos de investigación activos y trabaja directamente con nuestros docentes
+                            investigadores.
+                        </p>
+                        <ul class="text-sm text-text-secondary space-y-2 mb-4">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Beca de investigación
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Mentoría personalizada
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Publicación de resultados
+                            </li>
+                        </ul>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Aplicar ahora →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Thesis Projects -->
+                <div class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                            Proyectos de Tesis
+                        </h3>
+                        <p class="text-text-secondary mb-4">
+                            Desarrolla tu tesis de grado en temas de investigación de vanguardia con impacto real en la
+                            industria.
+                        </p>
+                        <ul class="text-sm text-text-secondary space-y-2 mb-4">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Temas innovadores
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Acceso a laboratorios
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Conexión con industria
+                            </li>
+                        </ul>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Ver temas disponibles →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Innovation Competitions -->
+                <div class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <div class="w-16 h-16 bg-success rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                            Concursos de Innovación
+                        </h3>
+                        <p class="text-text-secondary mb-4">
+                            Participa en competencias nacionales e internacionales de innovación tecnológica y
+                            emprendimiento.
+                        </p>
+                        <ul class="text-sm text-text-secondary space-y-2 mb-4">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Premios en efectivo
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Networking internacional
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                Oportunidades de inversión
+                            </li>
+                        </ul>
+                        <a href="javascript:void(0)"
+                            class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                            Próximas competencias →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-primary text-secondary">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                ¿Listo para Ser Parte de la Innovación?
+            </h2>
+            <p class="text-xl text-secondary-300 mb-8">
+                Únete a nuestro ecosistema de investigación e innovación. Colabora con nosotros en proyectos que
+                transforman el futuro.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="javascript:void(0)"
+                    class="bg-accent hover:bg-accent-600 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-smooth">
+                    Colaborar con Nosotros
+                </a>
+                <a href="faculty_directory.html"
+                    class="border-2 border-secondary text-secondary hover:bg-secondary hover:text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-smooth">
+                    Conocer Investigadores
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-800 text-secondary py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo and Description -->
+                <div class="md:col-span-2">
+                     <div class="flex items-center mb-4">
+                        <img src="/Img/LOGO-1.png" alt="TECBA" class="h-10 w-auto mr-3">
+                    </div>
+                    <p class="text-secondary-300 mb-4">
+                        Investigación e Innovación - TECBA | Forjando el Futuro Tecnológico
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-smooth">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-smooth">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" />
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-smooth">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Enlaces Rápidos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="institutional_identity.html"
+                                class="text-secondary-300 hover:text-accent transition-smooth">Identidad</a></li>
+                        <li><a href="faculty_directory.html"
+                                class="text-secondary-300 hover:text-accent transition-smooth">Docentes</a></li>
+                        <li><a href="academic_programs.html"
+                                class="text-secondary-300 hover:text-accent transition-smooth">Programas</a></li>
+                        <li><a href="research_and_innovation.html"
+                                class="text-secondary-300 hover:text-accent transition-smooth">Investigación</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contacto</h3>
+                    <ul class="space-y-4 text-secondary-300">
+                        <li>
+                            <strong>Cochabamba</strong><br>
+                            Tel: 4 4500614 · Móvil: <a href="tel:+59167408813" class="hover:text-accent">+591
+                                67408813</a><br>
+                            Calle Pasteur #260 entre Sucre y Bolívar<br>
+                            ✉ <a href="mailto:informacion@tecba.edu.bo"
+                                class="hover:text-accent">informacion@tecba.edu.bo</a>
+                        </li>
+                        <li>
+                            <strong>Sucre</strong><br>
+                            Tel: 4 6453697 · Móvil: <a href="tel:+59176123189" class="hover:text-accent">+591
+                                76123189</a><br>
+                            Calle Luis Paz Arce 202 - Av. Hernando Siles<br>
+                            ✉ <a href="mailto:tecdigital.ch@tecba.edu.bo"
+                                class="hover:text-accent">tecdigital.ch@tecba.edu.bo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-primary-700 mt-8 pt-8 text-center text-secondary-300">
+                <p>© 2024 Tecnológico Boliviano Alemán</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Counter animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const increment = target / 100;
+                let current = 0;
+
+                const updateCounter = () => {
+                    if (current < target) {
+                        current += increment;
+                        counter.textContent = Math.ceil(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target;
+                    }
+                };
+
+                updateCounter();
+            });
+        }
+
+        // Intersection Observer for counter animation
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe the statistics section
+        const statsSection = document.querySelector('.counter').closest('section');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const resetButton = document.getElementById('reset-filters');
+        const projectCards = document.querySelectorAll('.research-project');
+
+        // Filter button styles
+        const filterBtnStyles = 'px-4 py-2 rounded-lg font-medium transition-all duration-300 flex items-center';
+        const activeFilterStyles = 'bg-accent text-white shadow-card';
+        const inactiveFilterStyles =
+            'bg-secondary text-text-secondary hover:bg-accent-50 hover:text-accent border border-surface-300';
+
+        // Initialize filter buttons
+        filterButtons.forEach(button => {
+            button.className =
+                `filter-btn ${filterBtnStyles} ${button.classList.contains('active') ? activeFilterStyles : inactiveFilterStyles}`;
+        });
+
+        resetButton.className =
+            `reset-filter-btn ${filterBtnStyles} bg-surface-200 text-surface-700 hover:bg-surface-300`;
+
+        // Filter functionality
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.getAttribute('data-filter');
+
+                // Update active button
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('active');
+                    btn.className = `filter-btn ${filterBtnStyles} ${inactiveFilterStyles}`;
+                });
+
+                button.classList.add('active');
+                button.className = `filter-btn active ${filterBtnStyles} ${activeFilterStyles}`;
+
+                // Filter projects
+                projectCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'block';
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Reset filters
+        resetButton.addEventListener('click', () => {
+            // Reset all buttons
+            filterButtons.forEach(btn => {
+                btn.classList.remove('active');
+                btn.className = `filter-btn ${filterBtnStyles} ${inactiveFilterStyles}`;
+            });
+
+            // Activate "all" button
+            const allButton = document.querySelector('[data-filter="all"]');
+            allButton.classList.add('active');
+            allButton.className = `filter-btn active ${filterBtnStyles} ${activeFilterStyles}`;
+
+            // Show all projects
+            projectCards.forEach(card => {
+                card.style.display = 'block';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+    <script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+
+</html>

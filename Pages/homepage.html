@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnológico Boliviano Alemán - Tecnológico Boliviano Alemán</title>
+    <meta name="description"
+        content="TECBA - Excelencia académica que transforma carreras. Innovación tecnológica con fundamento sólido. Formando líderes del futuro tecnológico en Argentina.">
+    <link rel="stylesheet" href="../css/main.css">
+    <script type="module"
+        src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Ftecbadigi8460back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9">
+    </script>
+    <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+</head>
+
+<body class="bg-background font-inter">
+    <!-- Navigation Header -->
+    <nav class="bg-secondary shadow-institutional fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center mb-4">
+                    <img src="/Img/Imagen1.png" alt="TECBA" class="h-10 w-auto mr-3">
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage.html"
+                            class="text-primary font-semibold px-3 py-2 rounded-md text-sm hover:text-accent transition-smooth">Inicio</a>
+                        <a href="institutional_identity.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Identidad</a>
+                        <a href="faculty_directory.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Docentes</a>
+                        <a href="institutional_statistics.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Estadísticas</a>
+                        <a href="academic_programs.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Programas</a>
+                        <a href="research_and_innovation.html"
+                            class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm transition-smooth">Investigación</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-text-secondary hover:text-accent p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-secondary border-t border-surface-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage.html"
+                    class="text-primary font-semibold block px-3 py-2 rounded-md text-base">Inicio</a>
+                <a href="institutional_identity.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Identidad</a>
+                <a href="faculty_directory.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Docentes</a>
+                <a href="institutional_statistics.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Estadísticas</a>
+                <a href="academic_programs.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Programas</a>
+                <a href="research_and_innovation.html"
+                    class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base transition-smooth">Investigación</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden mt-16">
+        <!-- Background Video/Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1731149791398-404c444ed5c9"
+                alt="Estudiantes trabajando con tecnología avanzada en laboratorios de TECBA"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+            <div class="absolute inset-0 bg-primary opacity-70"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold text-secondary mb-6 animate-fade-in">
+                Descubre e <span class="text-accent">Inventa tu Talento Tecnológico FH</span>
+
+            </h1>
+            <p class="text-xl md:text-2xl text-secondary-300 mb-8 animate-slide-up">
+                Excelencia académica que transforma carreras
+            </p>
+            <p class="text-lg text-secondary-400 mb-12 max-w-2xl mx-auto animate-slide-up">
+                Somos una institución de Educación Superior Tecnológica Especializada, que aporta a una Bolivia
+                productiva formando profesionales con una clara orientación tecnológica.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up">
+                <a href="academic_programs.html" class="btn-primary text-lg px-8 py-4 inline-block">
+                    Explorar Programas
+                </a>
+                <a href="institutional_identity.html" class="btn-secondary text-lg px-8 py-4 inline-block">
+                    Conocer TECBA
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3">
+                </path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Animated Statistics Section -->
+    <section class="py-16 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Números que Hablan de Nuestra Excelencia
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Más de dos décadas formando profesionales tecnológicos de excelencia
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-accent mb-2 counter" data-target="2500">0</div>
+                    <p class="text-text-secondary font-medium">Graduados</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-accent mb-2 counter" data-target="95">0</div>
+                    <p class="text-text-secondary font-medium">% Empleabilidad</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-accent mb-2 counter" data-target="120">0</div>
+                    <p class="text-text-secondary font-medium">Docentes</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-accent mb-2 counter" data-target="25">0</div>
+                    <p class="text-text-secondary font-medium">Años de Experiencia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Access Cards -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Descubre TECBA
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Explora nuestras diferentes áreas y descubre por qué somos líderes en educación tecnológica
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Institutional Identity Card -->
+                <div class="card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1623078478974-7fd58475aab9"
+                            alt="Edificio institucional de TECBA mostrando arquitectura moderna"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Identidad Institucional
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Conoce nuestra misión, visión y valores que nos han posicionado como referentes en educación
+                        tecnológica.
+                    </p>
+                    <a href="institutional_identity.html"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Conocer más →
+                    </a>
+                </div>
+
+                <!-- Faculty Directory Card -->
+                <div class="card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1639380551988-30c6fb8c0416"
+                            alt="Profesores de TECBA en sesión de investigación colaborativa"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2942&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Cuerpo Docente
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Profesionales destacados con amplia experiencia académica e industrial que guían tu formación.
+                    </p>
+                    <a href="faculty_directory.html"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Ver docentes →
+                    </a>
+                </div>
+
+                <!-- Academic Programs Card -->
+                <div class="card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1684403798137-e83ee69e8fe8"
+                            alt="Estudiantes trabajando en proyectos tecnológicos en aulas modernas"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Programas Académicos
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Carreras diseñadas para formar profesionales competitivos en el mercado tecnológico actual.
+                    </p>
+                    <a href="academic_programs.html"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Ver programas →
+                    </a>
+                </div>
+
+                <!-- Research Card -->
+                <div class="card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1656431756476-4dc873d79678"
+                            alt="Laboratorio de investigación con equipos tecnológicos avanzados"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Investigación e Innovación
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Proyectos de vanguardia que contribuyen al desarrollo tecnológico y científico del país.
+                    </p>
+                    <a href="research_and_innovation.html"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Explorar investigación →
+                    </a>
+                </div>
+
+                <!-- Statistics Card -->
+                <div class="card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1727290870079-42d7ef70aee7"
+                            alt="Gráficos y estadísticas mostrando el crecimiento institucional de TECBA"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Estadísticas Institucionales
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Datos transparentes que demuestran nuestro impacto y crecimiento continuo.
+                    </p>
+                    <a href="institutional_statistics.html"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Ver estadísticas →
+                    </a>
+                </div>
+
+                <!-- Contact Card -->
+                <div class="card group hover:shadow-elevated transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1713998740833-f76168c04676"
+                            alt="Campus de TECBA con estudiantes interactuando en espacios modernos"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Admisiones
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Inicia tu camino hacia una carrera tecnológica exitosa. Conoce nuestro proceso de admisión.
+                    </p>
+                    <a href="javascript:void(0)"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Aplicar ahora →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News and Events -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Noticias y Eventos
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Mantente al día con las últimas novedades de TECBA
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- News Item 1 -->
+                <article class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1676054988250-bc5d81b610e4"
+                            alt="Ceremonia de graduación de TECBA con estudiantes celebrando"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <div class="text-sm text-accent font-medium mb-2">15 de Octubre, 2024</div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Nueva Cohorte de Graduados 2024
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Celebramos la graduación de 180 nuevos profesionales tecnológicos que se incorporan al mercado
+                        laboral.
+                    </p>
+                    <a href="javascript:void(0)"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Leer más →
+                    </a>
+                </article>
+
+                <!-- News Item 2 -->
+                <article class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1656431756476-4dc873d79678"
+                            alt="Laboratorio de inteligencia artificial con equipos de última generación"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.pixabay.com/photo/2017/05/10/19/29/robot-2301646_1280.jpg'; this.onerror=null;">
+                    </div>
+                    <div class="text-sm text-accent font-medium mb-2">8 de Octubre, 2024</div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Nuevo Laboratorio de IA
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Inauguramos nuestro laboratorio de Inteligencia Artificial equipado con la tecnología más
+                        avanzada.
+                    </p>
+                    <a href="javascript:void(0)"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Leer más →
+                    </a>
+                </article>
+
+                <!-- News Item 3 -->
+                <article class="card group hover:shadow-elevated transition-all duration-300">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1610074068174-ec6f54eb00bb"
+                            alt="Competencia de programación con estudiantes participando activamente"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.src='https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?q=80&w=2938&auto=format&fit=crop'; this.onerror=null;">
+                    </div>
+                    <div class="text-sm text-accent font-medium mb-2">1 de Octubre, 2024</div>
+                    <h3 class="text-xl font-semibold text-primary mb-3 group-hover:text-accent transition-smooth">
+                        Hackathon TECBA 2024
+                    </h3>
+                    <p class="text-text-secondary mb-4">
+                        Nuestros estudiantes brillaron en la competencia nacional de programación, obteniendo el primer
+                        lugar.
+                    </p>
+                    <a href="javascript:void(0)"
+                        class="text-accent font-semibold hover:text-accent-600 transition-smooth">
+                        Leer más →
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-primary text-secondary">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                ¿Listo para Forjar tu Futuro Tecnológico?
+            </h2>
+            <p class="text-xl text-secondary-300 mb-8">
+                Únete a la próxima generación de líderes tecnológicos. Tu carrera profesional comienza aquí.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="academic_programs.html"
+                    class="bg-accent hover:bg-accent-600 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-smooth">
+                    Ver Programas Académicos
+                </a>
+                <a href="javascript:void(0)"
+                    class="border-2 border-secondary text-secondary hover:bg-secondary hover:text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-smooth">
+                    Solicitar Información
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-800 text-secondary py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo and Description -->
+                <div class="md:col-span-2">
+                     <div class="flex items-center mb-4">
+                        <img src="/Img/LOGO-1.png" alt="TECBA" class="h-10 w-auto mr-3">
+                    </div>
+                    <p class="text-secondary-300 mb-4">
+                        Investigación e Innovación - TECBA | Forjando el Futuro Tecnológico
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-smooth">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-smooth">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" />
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-smooth">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Enlaces Rápidos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="institutional_identity.html"
+                                class="text-secondary-300 hover:text-accent transition-smooth">Identidad</a></li>
+                        <li><a href="faculty_directory.html"
+                                class="text-secondary-300 hover:text-accent transition-smooth">Docentes</a></li>
+                        <li><a href="academic_programs.html"
+                                class="text-secondary-300 hover:text-accent transition-smooth">Programas</a></li>
+                        <li><a href="research_and_innovation.html"
+                                class="text-secondary-300 hover:text-accent transition-smooth">Investigación</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contacto</h3>
+                    <ul class="space-y-4 text-secondary-300">
+                        <li>
+                            <strong>Cochabamba</strong><br>
+                            Tel: 4 4500614 · Móvil: <a href="tel:+59167408813" class="hover:text-accent">+591
+                                67408813</a><br>
+                            Calle Pasteur #260 entre Sucre y Bolívar<br>
+                            ✉ <a href="mailto:informacion@tecba.edu.bo"
+                                class="hover:text-accent">informacion@tecba.edu.bo</a>
+                        </li>
+                        <li>
+                            <strong>Sucre</strong><br>
+                            Tel: 4 6453697 · Móvil: <a href="tel:+59176123189" class="hover:text-accent">+591
+                                76123189</a><br>
+                            Calle Luis Paz Arce 202 - Av. Hernando Siles<br>
+                            ✉ <a href="mailto:tecdigital.ch@tecba.edu.bo"
+                                class="hover:text-accent">tecdigital.ch@tecba.edu.bo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-primary-700 mt-8 pt-8 text-center text-secondary-300">
+                <p>&copy; 2025 TECBA - Instituto Tecnológico de Buenos Aires. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Counter animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const increment = target / 100;
+                let current = 0;
+
+                const updateCounter = () => {
+                    if (current < target) {
+                        current += increment;
+                        counter.textContent = Math.ceil(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target;
+                    }
+                };
+
+                updateCounter();
+            });
+        }
+
+        // Intersection Observer for counter animation
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe the statistics section
+        const statsSection = document.querySelector('.counter').closest('section');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+    <script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+
+</html>
